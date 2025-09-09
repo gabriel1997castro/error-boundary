@@ -1,0 +1,24 @@
+{
+  "inventory": [
+    {
+      "id": 1,
+      "description": "Laptop",
+      "amount": 12
+    },
+    {
+      "id": 2,
+      "description": "Smartphone",
+      "amount": 34
+    },
+    {
+      "id": 3,
+      "description": "Headphones",
+      "amount": 25
+    },
+    {
+      "id": 4,
+      "description": "Coffee Maker",
+      "amount": 7
+    }
+  ]
+}
